@@ -1,0 +1,98 @@
+
+
+body{
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: #a2d2ff;
+    background: linear-gradient(#a2d2ff , #EFB0C9);
+    color: #ffffff;
+
+}
+
+#nick-image{
+    width: 250px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+}
+
+h1, h2, h3, h4, p{
+    text-shadow: 0px 0px 1px black;
+}
+
+#bday-date{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin:0px;
+}
+
+#bday-age{
+    margin : 5px 0 10px 0;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gift-image{
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+#img-cheers{
+    height: 200px;
+}
+#img-cheers:hover{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmpmMjZsMWQ5Ym1tdndqeHFrcXZkcHg5b2Q2eWZzaTluNDFoc3dvNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/g9582DNuQppxC/giphy.gif");
+}
+
+#img-happy:hover{
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWtmbjdkbWU3NDlveWdoZHh4aXJyd3J5NHc2ajRtbDRyY21qODRjbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11sBLVxNs7v6WA/giphy.gif");
+}
+
+#img-hot:hover{
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDRibzZ2MjBibnpzMno4eXpkeDk4NGM4eW1jbDRmOWE4dTcxZ3I4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zJA3GNVcXhvzFT3e00/giphy.gif");
+}
+
+#img-genius:hover{
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTd6MDBrYXQzZzdtaW55NjhwYzBqdHlrdmhidjVjaG90MG01Z215OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/oNKLBehxbnoqY/giphy.gif")
+}
+
+#img-badass:hover{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGZ4b3pqbzJlNW9qcTA2YmllYW9vdm9zdjc1eTNxNDk4NDJiMmk5MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9jWu7BuHufyLs7m/giphy.gif")
+}
+
+.gift-section{
+    margin-top: 80px;
+}
+
+.message{
+    margin-bottom: 10px;
+}
+
+#instruction{
+    margin-top: 0px;
+}
+
+#footer{
+    width: 400px;
+    margin: 50px auto 20px;
+    font-style: italic;
+}
+
+a{
+    color: white;
+}
+
